@@ -23,10 +23,11 @@ bool isValid(string s) {
             }
 
             st.pop();
-        }
+        
     }
+}
 
-    return true;
+    return st.empty();
 }
 
 int main() {
